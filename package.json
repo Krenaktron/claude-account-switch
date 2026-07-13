@@ -1,0 +1,24 @@
+{
+  "name": "claude-account-switch",
+  "version": "1.0.0",
+  "description": "One-click Claude Code account switcher — rotate which account pays without touching your projects or history.",
+  "author": "Krenaktron",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.claude.account-switch",
+    "productName": "Claude Account Switch",
+    "win": { "target": "portable" },
+    "files": ["main.js", "preload.js", "src/**/*"],
+    "directories": { "output": "dist" }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}

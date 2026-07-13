@@ -1,0 +1,109 @@
+:root {
+  --bg: #0d0d0d;
+  --surface: #1c1c1c;
+  --surface-2: #262626;
+  --text: #e6e6e6;
+  --muted: #8a8a8a;
+  --border: rgba(160,160,160,0.18);
+  --accent: #DD5054;
+  --accent-light: #E96A6D;
+  --danger: #f59e0b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+}
+#titlebar {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px 0 14px;
+  background: #111;
+  -webkit-app-region: drag;
+  flex-shrink: 0;
+}
+#titlebar .title { font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.titlebar-controls { display: flex; align-items: center; gap: 4px; -webkit-app-region: no-drag; }
+.titlebar-btn {
+  width: 28px; height: 24px;
+  background: none; border: none; color: var(--muted); cursor: pointer; font-size: 12px;
+  border-radius: 4px; font-family: inherit;
+}
+.titlebar-btn:hover { background: rgba(255,255,255,0.08); color: #fff; }
+.lang-select {
+  font-family: inherit; font-size: 11px; color: var(--muted); background: transparent;
+  border: 1px solid var(--border); border-radius: 4px; padding: 3px 6px; cursor: pointer;
+  max-width: 120px;
+}
+.lang-select:hover { color: var(--text); }
+.lang-select option { background: var(--surface); color: var(--text); }
+#btn-close {
+  width: 34px; height: 26px;
+  background: none; border: none; color: var(--muted); cursor: pointer; font-size: 12px;
+  border-radius: 4px;
+}
+#btn-close:hover { background: rgba(255,255,255,0.08); color: #fff; }
+
+.body { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+.field-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
+
+.select {
+  width: 100%;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238a8a8a' stroke-width='3' stroke-linecap='round'><polyline points='6 9 12 15 18 9'></polyline></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+.select:hover { border-color: var(--accent); }
+.select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 2px rgba(221,80,84,0.18); }
+.select option { background: var(--surface); color: var(--text); }
+
+.active-email { font-size: 11px; color: var(--muted); font-family: Consolas, monospace; min-height: 14px; }
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover:not(:disabled) { background: var(--accent-light); border-color: var(--accent-light); }
+.btn.ghost { background: transparent; color: var(--muted); }
+.btn.ghost:hover { background: var(--surface); color: var(--text); }
+.btn.danger { background: transparent; border-color: rgba(245,158,11,0.4); color: var(--danger); }
+.btn.danger:hover { background: rgba(245,158,11,0.1); }
+
+.status { font-size: 11px; color: var(--muted); text-align: center; margin-top: 2px; }
+
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 50; }
+.modal.hidden { display: none; }
+.modal-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; width: 360px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); }
+.modal-box h3 { font-size: 14px; margin-bottom: 8px; }
+.modal-box p { font-size: 12px; color: var(--muted); line-height: 1.5; margin-bottom: 14px; }
+.modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
+.modal-actions button { padding: 7px 14px; font-size: 12px; font-family: inherit; border-radius: 6px; cursor: pointer; border: 1px solid var(--border); }
+.modal-actions .primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.modal-actions .secondary { background: var(--surface-2); color: var(--text); }
+.modal-actions input { width: 100%; padding: 8px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; color: var(--text); font-family: inherit; font-size: 13px; margin-bottom: 12px; }
