@@ -22,6 +22,9 @@ preserved. Writes are atomic: write-to-temp then rename.
 - Your harness: skills, hooks, agents, MCP config, `CLAUDE.md`, plugins
 - Your memory files, file history, search index
 - The Claude **Desktop** app's private datastore (`%LOCALAppData%\Packages\Claude_*`)
+  — this tool only rotates the credential used by standalone Claude Code (the
+  `claude` CLI and the VS Code extension / VS Code forks). The Claude application
+  uses a separate auth store it cannot and does not touch.
 - Any network endpoint — **the app makes zero outbound network requests**
 
 Because history and harness live in a single shared `~/.claude` that is never

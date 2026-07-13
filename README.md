@@ -22,8 +22,14 @@ Built for people with more than one Claude account (two Pro plans, a personal +
 a work one, etc.) who want to keep working in the **same conversations, same
 harness**, and just change **who pays** when one account's quota runs low.
 
-> Works with **standalone Claude Code** (the VS Code extension or the `claude`
-> CLI). It does **not** switch accounts inside the Claude **Desktop** chat app.
+> **Works with:** the `claude` CLI, the VS Code extension, and VS Code
+> **forks/extensions** (Cursor, Windsurf, Trae, VSCodium, …) — anything that
+> runs Claude Code and stores its credential in `~/.claude/.credentials.json`.
+>
+> **Does NOT work with:** the Claude **application** (the "Claude Code app" /
+> Claude Desktop), which keeps per-account auth and history in a private
+> datastore no external tool can safely swap. Use its built-in account switcher
+> for that.
 
 ---
 
@@ -160,10 +166,11 @@ All other keys in those two files are preserved. Writes are atomic
 
 ## Limitations
 
-- **Claude Desktop app** — this tool rotates the credential used by standalone
-  Claude Code (CLI / VS Code extension). The Desktop chat app keeps its own
-  per-account auth and history in a private datastore an external tool cannot
-  safely swap; use its built-in switcher instead.
+- **The Claude application (Claude Desktop / "Claude Code app")** — this tool
+  rotates the credential used by standalone Claude Code (the `claude` CLI, the
+  VS Code extension, and VS Code forks like Cursor / Windsurf / Trae). The
+  Claude application keeps per-account auth and history in a private datastore
+  an external tool cannot safely swap; use its built-in account switcher instead.
 - **Windows only** for now (PowerShell-based process detection). PRs for
   macOS/Linux welcome.
 - **One account active at a time** — this is a credential rotator, not a
