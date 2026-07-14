@@ -207,6 +207,70 @@ invariant: **a switch may only modify `claudeAiOauth` and `oauthAccount`** —
 never anything under `~/.claude/projects`. See
 **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 
+## Manifest
+
+- English
+
+I believe in a fairer world.
+
+At the same time, I recognize that large language models are still accessible
+to relatively few people. They are controversial technologies, and their adoption
+can contribute to the loss of jobs held by many skilled and qualified professionals. 
+Despite these concerns, I have chosen to embrace them fully and dedicate myself 
+to learning, building, and creating with them.
+
+At this moment in my life, this is also about survival—being able to pay my bills
+and find a sustainable professional path. Changing careers is neither simple nor
+something that happens overnight. It requires time, effort, persistence, and the
+willingness to begin again.
+
+I hope that, in the future, when I am more financially secure and able to dedicate more
+of my time and work to nonprofit initiatives, I will have the opportunity to help others
+every day. That is not merely an ambition; it is part of what I believe in.
+
+Reducing inequality is something we can pursue through our actions at every level.
+It can mean voting for representatives who are genuinely committed to building a 
+fairer society. It can mean sharing part of our knowledge, time, labor, or opportunities
+with others. It can also be present in our simplest and most ordinary daily choices.
+
+A fairer world is not created through a single grand gesture. It is built gradually,
+through the decisions we make and the ways in which we choose to treat and support one another.
+
+That is what I believe in.
+
+- Portuguese
+
+Eu acredito em um mundo mais justo.
+
+Ao mesmo tempo, reconheço que os grandes modelos de linguagem ainda são tecnologias 
+acessíveis a relativamente poucas pessoas. São ferramentas controversas, e sua adoção
+pode contribuir para a perda do trabalho de muitos profissionais capacitados e qualificados.
+Apesar dessas preocupações, decidi abraçá-las por completo e me dedicar intensamente
+a aprender, construir e criar com elas.
+
+Neste momento da minha vida, essa escolha também está relacionada à sobrevivência:
+à necessidade de pagar minhas contas e encontrar um caminho profissional sustentável.
+Mudar de carreira não é simples e tampouco acontece da noite para o dia. É um processo
+que exige tempo, esforço, persistência e disposição para recomeçar.
+
+Espero que, no futuro, quando estiver financeiramente mais tranquilo e puder dedicar
+uma parte maior do meu tempo e do meu trabalho a iniciativas sem fins lucrativos, eu 
+tenha a oportunidade de ajudar outras pessoas todos os dias. Isso não é apenas uma ambição; 
+faz parte daquilo em que acredito.
+
+Reduzir a desigualdade é algo que podemos buscar por meio de nossas ações em todos os níveis. 
+Pode significar votar em representantes verdadeiramente comprometidos com a construção de
+uma sociedade mais justa. Pode significar compartilhar parte do nosso conhecimento, do nosso
+tempo, do nosso trabalho ou das oportunidades que recebemos. Também pode estar presente nas
+escolhas mais simples e comuns do nosso cotidiano.
+
+Um mundo mais justo não é construído por meio de um único grande gesto. Ele é construído
+gradualmente, pelas decisões que tomamos e pela maneira como escolhemos tratar e apoiar
+uns aos outros.
+
+É nisso que eu acredito.
+
+
 ## License
 
 [MIT](LICENSE) © Krenaktron — do whatever you want, just keep the notice.
