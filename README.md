@@ -207,6 +207,20 @@ invariant: **a switch may only modify `claudeAiOauth` and `oauthAccount`** —
 never anything under `~/.claude/projects`. See
 **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 
+## Support
+
+```
+   more support  ──►  more time  ──►  more free tools
+```
+
+Claude Account Switch is free and MIT, and stays that way. If it saves you time, you can give some of
+it back to the next free tool: **[patreon.com/krenaktron](https://www.patreon.com/krenaktron)**, any
+amount, once or monthly. Why, and what it turns into:
+[SUPPORT.md](https://github.com/Krenaktron/RustFilesPlus/blob/main/SUPPORT.md).
+
+More from Krenaktron: **[RustFilesPlus](https://github.com/Krenaktron/RustFilesPlus)**, instant search
+of whole NTFS disks on macOS, read from the MFT.
+
 ## Manifest
 
 - English
